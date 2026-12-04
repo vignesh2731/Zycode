@@ -26,7 +26,6 @@ jobs:
           persist-credentials: false
       - uses: safedep/vet@v2.0.0-alpha.20261129080659
         with:
-          config: .github/vet/config.yml
           policy: .github/vet/policy.yml
           package-cooldown: "2"
           tenant-id: ${{ secrets.SAFEDEP_CLOUD_TENANT_DOMAIN }} # no api-key, so vet uses the ID token
